@@ -243,3 +243,5 @@ blockquote {
 .post-nav a span { display: block; color: var(--gold-2); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
 .post-nav-next { text-align: right; }
 @media (max-width: 860px) { .post-nav { grid-template-columns: 1fr; } .post-nav-next { text-align: left; } }
+.prose .sources { padding-left: 20px; font-size: 0.92rem; line-height: 1.5; }
+.prose .sources li { margin: 0 0 6px; word-break: break-word; }
