@@ -18,12 +18,12 @@
   "dateModified": "YYYY-MM-DD",
   "author": {
     "@type": "Organization",
-    "name": "Постигни",
+    "name": "Постигни победа",
     "url": "https://postigni.win/"
   },
   "publisher": {
     "@type": "Organization",
-    "name": "Постигни",
+    "name": "Постигни победа",
     "url": "https://postigni.win/"
   },
   "mainEntityOfPage": "https://postigni.win/blog/SLUG/"
