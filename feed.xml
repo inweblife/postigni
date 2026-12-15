@@ -6,12 +6,20 @@
     <description>Истории на успешни хора, които са постигнали своята победа.</description>
     <language>bg</language>
     <atom:link href="https://postigni.win/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 20 Nov 2026 18:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0200</lastBuildDate>
     <image>
       <url>https://postigni.win/icon-192.png</url>
       <title>Постигни победа</title>
       <link>https://postigni.win/</link>
     </image>
+    <item>
+      <title><![CDATA[Минерална вода „Княжево“ може да се пие всеки ден]]></title>
+      <link>https://postigni.win/blog/voda-kniajevo-vseki-den/</link>
+      <guid isPermaLink="true">https://postigni.win/blog/voda-kniajevo-vseki-den/</guid>
+      <description><![CDATA[Минерална вода „Княжево“ може да се пие всеки ден. Водата е с ниска минерализация, което я прави безопасна за всекидневна употреба.]]></description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0200</pubDate>
+      <enclosure url="https://postigni.win/img/voda-kniajevo-vseki-den-og.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title><![CDATA[Карлос Насар: от травмата до златото]]></title>
       <link>https://postigni.win/blog/karlos-nasar/</link>
